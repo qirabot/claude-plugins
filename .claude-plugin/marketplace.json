@@ -1,0 +1,27 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "qirabot",
+  "description": "Qirabot Claude Code plugins — drive any GUI with natural language.",
+  "owner": {
+    "name": "Qirabot Team",
+    "email": "support@qirabot.com"
+  },
+  "plugins": [
+    {
+      "name": "qirabot",
+      "description": "Drive any GUI with natural language — click, type, extract, and verify on web browsers, Android, iOS, desktop apps, and games.",
+      "author": {
+        "name": "Qirabot Team",
+        "email": "support@qirabot.com"
+      },
+      "category": "development",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/qirabot/qirabot-python.git",
+        "path": "plugins/qirabot",
+        "ref": "main"
+      },
+      "homepage": "https://qirabot.com"
+    }
+  ]
+}
