@@ -17,7 +17,7 @@
       "category": "development",
       "source": {
         "source": "git-subdir",
-        "url": "https://github.com/qirabot/qirabot-python.git",
+        "url": "https://github.com/qirabot/qirabot.git",
         "path": "plugins/qirabot",
         "ref": "main"
       },

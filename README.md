@@ -3,7 +3,7 @@
 A lightweight [Claude Code](https://code.claude.com) plugin marketplace for
 Qirabot. Adding it downloads only this small catalog; installing the plugin
 fetches **only** the `plugins/qirabot/` subdirectory of the SDK (via a
-`git-subdir` source), so you never clone the whole [`qirabot-python`](https://github.com/qirabot/qirabot-python)
+`git-subdir` source), so you never clone the whole [`qirabot`](https://github.com/qirabot/qirabot)
 repo.
 
 ## Install
